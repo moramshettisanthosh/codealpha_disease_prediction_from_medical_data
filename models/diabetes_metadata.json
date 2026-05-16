@@ -1,0 +1,89 @@
+{
+  "disease_key": "diabetes",
+  "disease_name": "Diabetes",
+  "feature_names": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age"
+  ],
+  "best_model": "svm",
+  "best_f1_score": 0.6346,
+  "model_comparison": [
+    {
+      "accuracy": 0.7143,
+      "precision": 0.6087,
+      "recall": 0.5185,
+      "f1_score": 0.56,
+      "confusion_matrix": [
+        [
+          82,
+          18
+        ],
+        [
+          26,
+          28
+        ]
+      ],
+      "model_name": "logistic_regression"
+    },
+    {
+      "accuracy": 0.7532,
+      "precision": 0.66,
+      "recall": 0.6111,
+      "f1_score": 0.6346,
+      "confusion_matrix": [
+        [
+          83,
+          17
+        ],
+        [
+          21,
+          33
+        ]
+      ],
+      "model_name": "svm"
+    },
+    {
+      "accuracy": 0.7597,
+      "precision": 0.6809,
+      "recall": 0.5926,
+      "f1_score": 0.6337,
+      "confusion_matrix": [
+        [
+          85,
+          15
+        ],
+        [
+          22,
+          32
+        ]
+      ],
+      "model_name": "random_forest"
+    },
+    {
+      "accuracy": 0.7338,
+      "precision": 0.6226,
+      "recall": 0.6111,
+      "f1_score": 0.6168,
+      "confusion_matrix": [
+        [
+          80,
+          20
+        ],
+        [
+          21,
+          33
+        ]
+      ],
+      "model_name": "xgboost"
+    }
+  ],
+  "trained_at": "2026-05-15T08:23:30.699511+00:00",
+  "n_samples": 768,
+  "n_features": 8
+}

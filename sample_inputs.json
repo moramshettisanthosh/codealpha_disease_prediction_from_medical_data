@@ -1,0 +1,37 @@
+{
+  "heart": {
+    "description": "UCI Cleveland Heart Disease — sample patient",
+    "features": {
+      "age": 63,
+      "sex": 1,
+      "cp": 3,
+      "trestbps": 145,
+      "chol": 233,
+      "fbs": 1,
+      "restecg": 0,
+      "thalach": 150,
+      "exang": 0,
+      "oldpeak": 2.3,
+      "slope": 0,
+      "ca": 0,
+      "thal": 6
+    }
+  },
+  "diabetes": {
+    "description": "Pima Indians Diabetes — sample patient",
+    "features": {
+      "pregnancies": 6,
+      "glucose": 148,
+      "blood_pressure": 72,
+      "skin_thickness": 35,
+      "insulin": 0,
+      "bmi": 33.6,
+      "diabetes_pedigree": 0.627,
+      "age": 50
+    }
+  },
+  "cancer": {
+    "description": "Breast Cancer Wisconsin — use Load Sample in UI after training (30 features)",
+    "note": "Run training first; GET /samples/cancer returns full feature vector"
+  }
+}

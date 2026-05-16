@@ -1,0 +1,94 @@
+{
+  "disease_key": "heart",
+  "disease_name": "Heart Disease",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "best_model": "random_forest",
+  "best_f1_score": 0.8852,
+  "model_comparison": [
+    {
+      "accuracy": 0.8689,
+      "precision": 0.8125,
+      "recall": 0.9286,
+      "f1_score": 0.8667,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "model_name": "logistic_regression"
+    },
+    {
+      "accuracy": 0.8525,
+      "precision": 0.8065,
+      "recall": 0.8929,
+      "f1_score": 0.8475,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          3,
+          25
+        ]
+      ],
+      "model_name": "svm"
+    },
+    {
+      "accuracy": 0.8852,
+      "precision": 0.8182,
+      "recall": 0.9643,
+      "f1_score": 0.8852,
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          1,
+          27
+        ]
+      ],
+      "model_name": "random_forest"
+    },
+    {
+      "accuracy": 0.8525,
+      "precision": 0.7879,
+      "recall": 0.9286,
+      "f1_score": 0.8525,
+      "confusion_matrix": [
+        [
+          26,
+          7
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "model_name": "xgboost"
+    }
+  ],
+  "trained_at": "2026-05-15T08:23:29.550362+00:00",
+  "n_samples": 303,
+  "n_features": 13
+}
